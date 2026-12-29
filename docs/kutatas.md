@@ -24,7 +24,7 @@ A koncepció alapja jól elkülöníthető nappali pihenési etapok és az azokh
 | Megnézett app / megoldás | Ami jól működik benne | Amit egyszerűbben / másként akartam |
 | --- | --- | --- |
 | gyári telefonos időzítő | gyors, mindenki ismeri | nincs magyarázat az időtartamok hatásáról |
-| [2. alkalmazás neve] | [pl. ...] | [pl. túl sok funkció / fizetős / zsúfolt] |
+| Effective Napping – Nap Timer | Sok szundi típus | nem elég letisztult/nyugodt látvány, ébresztés nem működik |
 
 ## 5. Főbb tervezési szempontok
 - **Előre beállított gombok kézi görgetés helyett:** 4 egyértelmű választás a nyitólapon (`Espresso`, `Classic`, `Deep dive`, `Full cycle`).
