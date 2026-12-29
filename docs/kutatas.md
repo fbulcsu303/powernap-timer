@@ -29,5 +29,5 @@ A koncepció alapja jól elkülöníthető nappali pihenési etapok és az azokh
 ## 5. Főbb tervezési szempontok
 - **Előre beállított gombok kézi görgetés helyett:** 4 egyértelmű választás a nyitólapon (`Espresso`, `Classic`, `Deep dive`, `Full cycle`).
 - **Tájékoztatás minden időzítőnél:** rövid magyarázó szöveg segít kiválasztani az idözítő típusát.
-- **Nyugtató vizuális világ:** halvány levendulalila háttér, jól olvasható sötét tipográfia és az ébresztőórában szundikáló cica ikonja.
+- **Nyugtató vizuális világ:** halvány levendulalila háttér, jól olvasható sötét szöveg és az ébresztőórában alvó macska ikonja.
 - **Szokáskövetés előkészítése:** külön `History` nézet a későbbi pihenési előzmények naplózásához.
